@@ -4,7 +4,6 @@
 
 I build real products that solve real problems — from a study-notes platform used by students in India and abroad, to ERP systems that replace paper registers in schools and colleges.
 
-> "Sirf sapna dekhne se kaam nahi chalega, usme process karna hoga, mehnat karna hoga."
 > *(Dreams alone don't work — you have to follow the process and put in the effort.)*
 
 ## 🚀 What I've Built
